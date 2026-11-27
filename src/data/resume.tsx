@@ -192,6 +192,38 @@ export const DATA = {
       video: "",
     },
     {
+      title: "Fintech Feature Store & Fraud Risk Engine",
+      href: "https://fintech-feature-store-v1.streamlit.app/",
+      dates: "2026",
+      active: true,
+      description:
+        "Architected a Dual-Store Feature Store to eliminate Train/Serve Skew for a fintech fraud model. Engineered point-in-time correct historical queries using DuckDB ASOF joins and Parquet to prevent training data leakage, paired with a sub-10ms Redis online serving layer. Enforced data integrity via a custom CI/CD Pytest Parity Gate that blocks deployments on any drift, and deployed an interactive Streamlit dashboard demonstrating real-time feature retrieval and inference.",
+      technologies: [
+        "Python",
+        "DuckDB",
+        "Redis",
+        "Parquet",
+        "Pytest",
+        "Feature Store",
+        "MLOps",
+        "Streamlit",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://fintech-feature-store-v1.streamlit.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Joystyxx/fintech-feature-store-v1",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/feature-store.png",
+      video: "",
+    },
+    {
       title: "MongoDB-Backed Customer Churn ML Pipeline",
       href: "https://telco-churn-predictor-mdb.streamlit.app/",
       dates: "2026",
